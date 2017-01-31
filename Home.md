@@ -2,7 +2,7 @@
 
 From here you can find:
 
-A project Blog
-Additional documentation for the project
-Frequently Asked Questions
-Contact Details
+ * A project Blog
+ * Additional documentation for the project
+ * Frequently Asked Questions
+ * Contact Details
