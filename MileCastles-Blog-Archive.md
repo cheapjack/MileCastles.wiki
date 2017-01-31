@@ -2,4 +2,4 @@
 
 Find out about how the game is being made!
 
- * [January 31st 2017](
+ * [January 31st 2017](https://github.com/cheapjack/MileCastles/wiki/Blogpost-1)
